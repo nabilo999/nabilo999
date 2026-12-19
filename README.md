@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hey, I’m Nabil.
 
-<!--
-**nabilo999/nabilo999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I studied computer science at Hunter College. I like turning ideas into things I can actually use.
 
-Here are some ideas to get you started:
+<img src="media/tamie-first.webp" width="100%" alt="Project demos for Tamie, Piano Drills, GESTR, Stanley, and ScoutDB">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://tamie.vercel.app/">Tamie</a> &nbsp; · &nbsp;
+  <a href="https://piano-drills.netlify.app/">Piano Drills</a> &nbsp; · &nbsp;
+  <a href="https://github.com/nabilo999/Gestr-CTP-Capstone">GESTR</a> &nbsp; · &nbsp;
+  <a href="https://github.com/nabilo999/Robotics-Project">Stanley</a> &nbsp; · &nbsp;
+  <a href="https://scout-db-capstone.vercel.app/">ScoutDB</a>
+</p>

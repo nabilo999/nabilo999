@@ -1,0 +1,37 @@
+name: Rotate the featured project
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Update only the carousel image in the profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          profile="repos/$GITHUB_REPOSITORY/contents/README.md"
+          gh api "$profile" > current.json
+          jq -r .content current.json | base64 -d > README.md
+          node <<'JS'
+          const fs = require('node:fs');
+          const projects = ['tamie', 'piano-drills', 'gestr', 'stanley', 'scoutdb'];
+          const readme = fs.readFileSync('README.md', 'utf8');
+          const match = readme.match(/src="media\/([a-z-]+)-first\.webp"/);
+          const index = projects.indexOf(match?.[1]);
+          if (index < 0) throw Error('No known carousel found');
+          const next = projects[(index + 1) % projects.length];
+          fs.writeFileSync('README.md', readme.replace(match[0], 'src="media/' + next + '-first.webp"'));
+          JS
+          gh api --method PUT "$profile" \
+            -f sha="$(jq -r .sha current.json)" \
+            -f message="Rotate the featured project" \
+            -f content="$(base64 -w0 README.md)" --silent
