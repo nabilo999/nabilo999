@@ -2,7 +2,7 @@
 
 I studied computer science at Hunter College. I like turning ideas into things I can actually use.
 
-<img src="media/piano-drills-first.webp" width="100%" alt="Project demos for Tamie, Piano Drills, GESTR, Stanley, and ScoutDB">
+<img src="media/gestr-first.webp" width="100%" alt="Project demos for Tamie, Piano Drills, GESTR, Stanley, and ScoutDB">
 
 <p align="center">
   <a href="https://tamie.vercel.app/">Tamie</a> &nbsp; · &nbsp;
